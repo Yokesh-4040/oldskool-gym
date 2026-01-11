@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Terms &amp; Conditions Acknowledgement</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#441ff9",
+                        "background-light": "#f6f5f8",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #111;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 10px;
+        }
+        .glow-button {
+            box-shadow: 0 0 20px rgba(68, 31, 249, 0.4);
+        }
+        input:checked + span .checkbox-inner {
+            background-color: #441ff9;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary/30">
+<div class="relative flex h-screen w-full flex-col max-w-md mx-auto overflow-hidden">
+<!-- TopAppBar -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+<a href="onboarding-goals.html" aria-label="Go back" class="text-white flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined text-white">arrow_back_ios</span>
+</a>
+<h2 class="text-white text-sm font-medium leading-tight tracking-widest uppercase flex-1 text-center pr-12 opacity-60">Step 5 of 5</h2>
+</header>
+<main class="flex-1 flex flex-col overflow-hidden">
+<!-- HeadlineText -->
+<div class="px-6 pt-8 pb-4">
+<h1 class="text-white tracking-tighter text-[40px] font-bold leading-none uppercase italic border-l-4 border-primary pl-4">
+                    Terms &amp; <br/>Conditions
+                </h1>
+</div>
+<!-- Scrollable Agreement Container (BodyText) -->
+<div class="flex-1 px-6 overflow-hidden">
+<div class="h-full border border-white/10 rounded-lg bg-white/5 overflow-y-auto custom-scrollbar p-5">
+<div class="prose prose-invert prose-sm">
+<h3 class="text-white font-bold mb-2 uppercase tracking-wide">1. GYM RULES &amp; CONDUCT</h3>
+<p class="text-white/70 text-sm font-normal leading-relaxed mb-6">
+                            Safety is our priority. No dropping weights in non-designated areas. Always wipe down equipment after use using provided sanitizers. Proper athletic attire and closed-toe shoes are mandatory. Be respectful to fellow members; harassment or intimidation will result in immediate termination of membership.
+                        </p>
+<h3 class="text-white font-bold mb-2 uppercase tracking-wide">2. LIABILITY WAIVER</h3>
+<p class="text-white/70 text-sm font-normal leading-relaxed mb-6">
+                            Physical exercise involves inherent risks of injury. By using these facilities, you voluntarily assume all risks of injury, illness, damage, or loss. You agree to release and discharge the gym management from any and all claims or causes of action, known or unknown, arising out of negligence.
+                        </p>
+<h3 class="text-white font-bold mb-2 uppercase tracking-wide">3. PRIVACY &amp; DATA</h3>
+<p class="text-white/70 text-sm font-normal leading-relaxed mb-6">
+                            We collect data to improve your training experience. We do not sell your personal information to third parties. Your biometric data used for entry is encrypted and stored locally. Review our full Privacy Policy at our website for details on GDPR and CCPA compliance.
+                        </p>
+<h3 class="text-white font-bold mb-2 uppercase tracking-wide">4. CANCELLATION</h3>
+<p class="text-white/70 text-sm font-normal leading-relaxed">
+                            Memberships can be cancelled with 30 days notice. Prepaid memberships are non-refundable but may be transferred to another individual upon approval by management.
+                        </p>
+</div>
+</div>
+</div>
+<!-- Checklists -->
+<div class="px-6 py-6">
+<label class="group flex items-center gap-x-4 cursor-pointer select-none">
+<div class="relative">
+<input class="peer hidden" id="terms-checkbox" type="checkbox"/>
+<div class="h-8 w-8 rounded-lg border-2 border-white/20 bg-transparent flex items-center justify-center transition-all peer-checked:bg-primary peer-checked:border-primary">
+<span class="material-symbols-outlined text-white scale-0 transition-transform peer-checked:scale-100 font-bold">check</span>
+</div>
+</div>
+<span class="text-white text-xs font-bold leading-tight tracking-wider uppercase opacity-80 group-hover:opacity-100 transition-opacity">
+                        I acknowledge and agree to the terms
+                    </span>
+</label>
+</div>
+<!-- SingleButton (Action Section) -->
+<div class="px-6 pb-10">
+<!--
+                   Note: Using a div wrap to simulate the "enabled" state described.
+                   In a real app, this button would toggle opacity/pointer-events based on checkbox.
+                -->
+<a href="dashboard.html" class="glow-button flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 bg-primary text-white text-lg font-black leading-none tracking-tighter uppercase transition-all active:scale-[0.98] text-center">
+<span class="truncate">Finish &amp; Enter Gym</span>
+</a>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-2 mt-4 mx-auto w-32 bg-white/10 rounded-full"></div>
+</div>
+</main>
+</div>
+</body></html>

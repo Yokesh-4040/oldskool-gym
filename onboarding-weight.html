@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#441ff9",
+                        "background-light": "#f6f5f8",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glowing-white-icon {
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.7));
+        }
+        .glowing-button {
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+        }
+        .input-glow:focus-within {
+            box-shadow: 0 0 15px rgba(68, 31, 249, 0.3);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark font-display text-white selection:bg-primary selection:text-white">
+<div class="relative flex min-h-screen w-full flex-col bg-background-dark overflow-x-hidden max-w-[430px] mx-auto border-x border-white/5">
+<!-- Top App Bar -->
+<div class="flex items-center p-6 justify-between">
+<a href="onboarding-selfie.html" class="text-white/60 flex size-10 items-center justify-center rounded-full hover:bg-white/10 cursor-pointer transition-colors">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</a>
+<div class="text-sm font-medium text-white/40 tracking-widest">STEP 02/05</div>
+<div class="size-10"></div> <!-- Spacer for symmetry -->
+</div>
+<div class="flex flex-col flex-1 px-6 pb-12 pt-4 items-center">
+<!-- Hero Icon (Scale) -->
+<div class="relative mb-10 mt-4">
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full"></div>
+<div class="relative flex items-center justify-center p-8 rounded-full border-2 border-white/20 glowing-white-icon">
+<span class="material-symbols-outlined !text-[120px] text-white">scale</span>
+</div>
+</div>
+<!-- Headline -->
+<h1 class="text-white tracking-tighter text-[40px] font-bold leading-none text-center mb-4 uppercase italic">
+                MEASURE <br/> YOUR WEIGHT
+            </h1>
+<!-- Body Text -->
+<p class="text-white/60 text-base font-normal leading-relaxed text-center max-w-[280px] mb-12">
+                You will find a weight machine at the reception or in the changing rooms.
+            </p>
+<!-- Numeric Input Field -->
+<div class="w-full flex flex-col items-center gap-2 mb-auto">
+<div class="flex items-end justify-center w-full max-w-[240px] border-b-2 border-white/20 pb-4 focus-within:border-primary transition-all duration-300 input-glow">
+<input class="bg-transparent border-none text-center text-6xl font-bold p-0 focus:ring-0 w-full placeholder:text-white/10 text-white" placeholder="0.0" style="appearance: textfield;" type="number"/>
+<span class="text-2xl font-bold text-primary mb-2 ml-2 uppercase italic tracking-widest">kg</span>
+</div>
+<p class="text-white/30 text-xs font-medium tracking-[0.2em] uppercase mt-2">Enter current mass</p>
+</div>
+<!-- Image Section (Visual Context - Subtle) -->
+<div class="w-full mt-10 opacity-30 grayscale contrast-125 mb-10">
+<div class="w-full aspect-[21/9] rounded-xl overflow-hidden border border-white/10">
+<div class="w-full h-full bg-center bg-cover" data-alt="Dark aesthetic gym interior with iron weights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAuDIfRkKC6Lf6MpoyuuvezMVG1vogsE2DnfU1cc5bPgkkMCvJ-CITwCBW7P03C1hkPR926Yi4C71gGekofiCZdLz-7gkTW6XCfHlZUtldqADxYrBoaX2CQ_K0uA0c0yzhS-E40lk1R41m3yrrj_nNKCUQa0ebG8BhwW541qSH0MX5LzWQlflMQzCEmdn_9Z1IuDKInCwOiBUdOGbr2xtlD_e9bgJRJYzKNOvWQDzBcCIKlyZK4RnFktlgxHQvv6k2zNB2ZqURvzXOs");'>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="w-full pt-4">
+<a href="onboarding-height.html" class="w-full bg-white text-black font-bold text-lg py-5 rounded-xl uppercase tracking-widest glowing-button active:scale-[0.98] transition-all hover:bg-white/90 text-center">
+                    Continue
+                </a>
+<a href="onboarding-height.html" class="w-full mt-4 bg-transparent text-white/40 font-semibold text-sm py-2 uppercase tracking-widest hover:text-white transition-colors text-center">
+                    Skip for now
+                </a>
+</div>
+</div>
+<!-- IOS Indicator Bar -->
+<div class="flex justify-center pb-2">
+<div class="w-32 h-1 bg-white/20 rounded-full"></div>
+</div>
+</div>
+</body></html>

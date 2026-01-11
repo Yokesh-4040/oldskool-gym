@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta http-equiv="refresh" content="3;url=onboarding-selfie.html" />
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Account Verified - Old Skool Gym</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Inter:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        display: ["Bungee", "cursive"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --glow-white: rgba(255, 255, 255, 0.8);
+            --subtle-glow: rgba(255, 255, 255, 0.3);
+        }
+        .glow-icon {
+            filter: drop-shadow(0 0 15px var(--glow-white));
+        }
+        .glow-text {
+            text-shadow: 0 0 12px var(--glow-white);
+        }
+        .subtle-glow-text {
+            text-shadow: 0 0 8px var(--subtle-glow);
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+            background-color: #000000;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-white font-sans antialiased h-screen flex flex-col items-center justify-center overflow-hidden">
+<main class="relative z-10 flex flex-col items-center justify-center px-8 text-center">
+<div class="mb-10 relative">
+<div class="w-24 h-24 border-4 border-white rounded-full flex items-center justify-center glow-icon">
+<span class="material-symbols-outlined text-6xl font-bold">
+                    check
+                </span>
+</div>
+</div>
+<h1 class="font-display text-4xl sm:text-5xl tracking-tighter glow-text uppercase leading-tight mb-4">
+            Account<br/>Verified
+        </h1>
+<p class="font-sans text-xs sm:text-sm font-bold uppercase tracking-[0.3em] text-zinc-400 subtle-glow-text">
+            Getting you to the iron...
+        </p>
+</main>
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-zinc-800 rounded-full"></div>
+
+</body></html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Old Skool - Initial Sign Up</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Inter:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-dark": "#000000",
+                        "input-bg": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        display: ["Bungee", "cursive"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "4px",
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --glow-color: rgba(255, 255, 255, 0.8);
+            --input-border: rgba(255, 255, 255, 0.3);
+        }
+        .glow-text {
+            text-shadow: 0 0 12px var(--glow-color);
+        }
+        .glow-button {
+            box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+            background-color: #000000;
+        }
+        input:focus {
+            outline: none !important;
+            border-color: #ffffff !important;
+        }
+        .gender-btn:focus-within {
+            background-color: white;
+            color: black;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-dark text-white font-sans antialiased flex flex-col min-h-screen">
+<main class="flex-grow flex flex-col px-8 pt-16 pb-12">
+<header class="text-center mb-12">
+<h1 class="font-display text-5xl tracking-tighter glow-text leading-none uppercase">OLD<br/>SKOOL</h1>
+<p class="mt-4 font-display text-[10px] tracking-[0.3em] text-zinc-600 uppercase">Built for Iron</p>
+</header>
+<section class="space-y-6 flex-grow">
+<div class="space-y-5">
+<div class="space-y-2">
+<label class="block text-[11px] font-extrabold uppercase tracking-[0.2em] text-white">Full Name</label>
+<input class="w-full bg-input-bg border border-white/30 rounded-none px-4 py-4 text-white placeholder-zinc-700 font-bold uppercase text-sm focus:ring-0 transition-all" placeholder="Enter Full Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-extrabold uppercase tracking-[0.2em] text-white">Email Address</label>
+<input class="w-full bg-input-bg border border-white/30 rounded-none px-4 py-4 text-white placeholder-zinc-700 font-bold uppercase text-sm focus:ring-0 transition-all" placeholder="Enter Email" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-extrabold uppercase tracking-[0.2em] text-white">Age</label>
+<input class="w-full bg-input-bg border border-white/30 rounded-none px-4 py-4 text-white placeholder-zinc-700 font-bold uppercase text-sm focus:ring-0 transition-all" placeholder="25" type="number"/>
+</div>
+<div class="space-y-2">
+<label class="block text-[11px] font-extrabold uppercase tracking-[0.2em] text-white">Gender</label>
+<div class="grid grid-cols-3 gap-3">
+<label class="relative">
+<input checked="" class="peer sr-only" name="gender" type="radio"/>
+<div class="flex items-center justify-center py-4 border border-white/30 font-bold text-xs tracking-widest cursor-pointer peer-checked:bg-white peer-checked:text-black uppercase transition-all">
+                                Male
+                            </div>
+</label>
+<label class="relative">
+<input class="peer sr-only" name="gender" type="radio"/>
+<div class="flex items-center justify-center py-4 border border-white/30 font-bold text-xs tracking-widest cursor-pointer peer-checked:bg-white peer-checked:text-black uppercase transition-all">
+                                Female
+                            </div>
+</label>
+<label class="relative">
+<input class="peer sr-only" name="gender" type="radio"/>
+<div class="flex items-center justify-center py-4 border border-white/30 font-bold text-xs tracking-widest cursor-pointer peer-checked:bg-white peer-checked:text-black uppercase transition-all">
+                                Other
+                            </div>
+</label>
+</div>
+</div>
+</div>
+<div class="pt-8">
+<a href="signup-otp.html" class="w-full py-5 bg-white text-black font-display text-xl tracking-[0.2em] rounded-none glow-button hover:bg-zinc-200 transition-colors uppercase text-center">
+                    Continue
+                </a>
+</div>
+</section>
+<footer class="mt-8 text-center">
+<p class="text-[11px] font-extrabold tracking-widest text-zinc-500 uppercase">
+                Already a member?
+                <a class="text-white border-b border-white pb-0.5 ml-1" href="index.html">Log In</a>
+</p>
+</footer>
+</main>
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-36 h-1 bg-zinc-800 rounded-full"></div>
+
+</body></html>

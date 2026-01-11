@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Onboarding Height Input</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#441ff9",
+                        "background-light": "#f6f5f8",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glow-white {
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.4), 0 0 5px rgba(68, 31, 249, 0.3);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+        .ruler-glow {
+            filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.6));
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-white selection:bg-primary/30">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden border-x border-white/5">
+<!-- Top App Bar -->
+<div class="flex items-center p-6 pb-2 justify-between">
+<a href="onboarding-weight.html" class="text-white flex size-10 items-center justify-center rounded-full bg-white/5 border border-white/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back_ios_new</span>
+</a>
+<div class="text-white/40 text-sm font-medium tracking-[0.2em]">STEP 03/05</div>
+<div class="size-10"></div> <!-- Spacer for symmetry -->
+</div>
+<!-- Progress Indicator -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-4">
+<div class="h-1.5 w-6 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-6 rounded-full bg-white/20"></div>
+<div class="h-1.5 w-10 rounded-full bg-white glow-white"></div>
+<div class="h-1.5 w-6 rounded-full bg-white/20"></div>
+</div>
+<!-- Headline -->
+<div class="pt-8 px-6">
+<h1 class="text-white tracking-[0.15em] text-[32px] font-bold leading-tight text-center uppercase text-glow">
+                Enter Your <br/> Height
+            </h1>
+</div>
+<!-- Visual Content: Glowing Ruler -->
+<div class="flex-1 flex flex-col items-center justify-center relative py-10">
+<div class="relative flex items-center justify-center ruler-glow">
+<!-- Decorative Ruler SVG/Icon -->
+<div class="flex flex-col gap-4 items-center">
+<span class="material-symbols-outlined text-[120px] text-white font-thin">straighten</span>
+<div class="absolute inset-0 bg-primary/20 blur-[60px] rounded-full -z-10"></div>
+</div>
+</div>
+</div>
+<!-- Input Section -->
+<div class="px-8 pb-10">
+<div class="flex flex-col items-center gap-6">
+<div class="flex w-full max-w-[240px] items-stretch bg-[#111111] border-2 border-white/20 rounded-xl focus-within:border-white transition-colors duration-300">
+<input class="form-input flex w-full min-w-0 flex-1 bg-transparent border-none text-white focus:ring-0 h-20 text-[42px] font-bold text-center placeholder:text-white/10 p-0 pl-8" placeholder="180" type="number" value=""/>
+<div class="text-white/40 flex items-center justify-center pr-8 text-2xl font-medium">
+                        cm
+                    </div>
+</div>
+<p class="text-white/40 text-sm font-light tracking-wide italic">Average for your age group is 175cm</p>
+</div>
+</div>
+<!-- Numeric Keypad / Footer Action -->
+<div class="px-6 pb-12 mt-auto">
+<a href="onboarding-goals.html" class="w-full bg-white text-black font-bold py-5 rounded-xl tracking-[0.1em] text-lg hover:bg-white/90 active:scale-[0.98] transition-all glow-white uppercase text-center">
+                Finish Onboarding
+            </a>
+</div>
+<!-- Bottom Safe Area (iOS style) -->
+<div class="h-2 w-32 bg-white/20 rounded-full mx-auto mb-2"></div>
+</div>
+<!-- Image placeholders for background visual depth if needed -->
+<div class="hidden">
+<div class="w-full aspect-[1/1]" data-alt="Vertical neon measuring scale with metrics"></div>
+<div class="w-full aspect-[1/1]" data-alt="Abstract dark grid pattern with blue glow"></div>
+</div>
+</body></html>

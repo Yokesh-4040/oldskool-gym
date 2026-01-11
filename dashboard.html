@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Dashboard - Old Skool Gym</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Inter:wght@300;400;600;800&amp;display=swap" rel="stylesheet" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        display: ["Bungee", "cursive"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                },
+            },
+        };
+    </script>
+    <style type="text/tailwindcss">
+        :root {
+            --glow-color: rgba(255, 255, 255, 0.6);
+        }
+        .glow-text {
+            text-shadow: 0 0 12px var(--glow-color);
+        }
+        body {
+            background-color: #000000;
+        }
+    </style>
+</head>
+<body class="text-white font-sans antialiased">
+    <main class="px-8 w-full max-w-md mx-auto text-center py-16">
+        <h1 class="font-display text-5xl tracking-tighter glow-text uppercase leading-none mb-8">
+            Dashboard
+        </h1>
+        <p class="text-zinc-400 mb-12">Welcome back, member. Ready to crush it?</p>
+        <div class="space-y-4">
+            <a href="memberships.html" class="block w-full bg-zinc-800 text-white font-bold py-4 rounded-xl hover:bg-zinc-700 transition-colors">
+                View Membership Plans
+            </a>
+            <!-- Add more links here as needed -->
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Choose Membership Plan - Old Skool</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&amp;family=Bungee&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFD700",
+                        "background-light": "#F4F4F4",
+                        "background-dark": "#0A0A0A",
+                    },
+                    fontFamily: {
+                        display: ["Bungee", "cursive"],
+                        body: ["Outfit", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "12px",
+                    },
+                    boxShadow: {
+                        'glow': '0 0 15px rgba(255, 215, 0, 0.4)',
+                        'glow-lg': '0 0 25px rgba(255, 215, 0, 0.6)',
+                        'neon-active': '0 0 15px rgba(255, 215, 0, 0.8), inset 0 0 10px rgba(255, 215, 0, 0.2)',
+                    }
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        .old-skool-glow {
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.8), 0 0 20px rgba(255, 215, 0, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            min-height: max(844px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-body">
+<div class="h-12 w-full"></div>
+<header class="px-6 py-4 flex items-center justify-between sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-50">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 dark:bg-white/5 border border-slate-200 dark:border-white/10">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<h1 class="font-display text-xl tracking-wider text-primary old-skool-glow uppercase">Old Skool</h1>
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 dark:bg-white/5 border border-slate-200 dark:border-white/10">
+<span class="material-symbols-outlined text-2xl text-primary">info</span>
+</button>
+</header>
+<main class="px-6 py-4 pb-40">
+<div class="mb-8">
+<h2 class="text-3xl font-black mb-1">Choose Membership</h2>
+<p class="text-slate-500 dark:text-slate-400">Unlock full access to the iron paradise</p>
+</div>
+<div class="space-y-4">
+<div class="relative group">
+<div class="flex items-center justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 transition-all duration-300">
+<div class="flex-1">
+<h3 class="font-display text-xl text-slate-800 dark:text-white uppercase tracking-tight">1 Month</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Trial Access</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-black text-xl">₹1,599</span>
+<button class="px-5 py-2 rounded-xl bg-slate-100 dark:bg-white/5 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-black transition-colors">Select</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="flex items-center justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 transition-all duration-300">
+<div class="flex-1">
+<h3 class="font-display text-xl text-slate-800 dark:text-white uppercase tracking-tight">3 Months</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Quarterly Gains</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-black text-xl">₹4,199</span>
+<button class="px-5 py-2 rounded-xl bg-slate-100 dark:bg-white/5 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-black transition-colors">Select</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="flex items-center justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 transition-all duration-300">
+<div class="flex-1">
+<h3 class="font-display text-xl text-slate-800 dark:text-white uppercase tracking-tight">4 Months</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Season Special</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-black text-xl">₹4,999</span>
+<button class="px-5 py-2 rounded-xl bg-slate-100 dark:bg-white/5 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-black transition-colors">Select</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -top-3 right-6 z-10">
+<span class="bg-primary text-black text-[10px] font-black uppercase px-3 py-1 rounded-full shadow-glow tracking-widest">Best Value</span>
+</div>
+<div class="flex items-center justify-between p-5 rounded-3xl bg-slate-900 border-2 border-primary shadow-neon-active transition-all duration-300">
+<div class="flex-1">
+<h3 class="font-display text-xl text-primary uppercase tracking-tight old-skool-glow">6 Months</h3>
+<p class="text-primary/70 text-sm">Transformation Phase</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-black text-xl text-white">₹7,499</span>
+<button class="px-5 py-2 rounded-xl bg-primary text-black font-black text-xs uppercase tracking-widest shadow-glow">Select</button>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="flex items-center justify-between p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-white/10 transition-all duration-300">
+<div class="flex-1">
+<h3 class="font-display text-xl text-slate-800 dark:text-white uppercase tracking-tight">1 Year</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Loyalty Access</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="font-black text-xl">₹12,999</span>
+<button class="px-5 py-2 rounded-xl bg-slate-100 dark:bg-white/5 font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-black transition-colors">Select</button>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 p-6 rounded-3xl bg-primary/5 border border-primary/20">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary">verified</span>
+<div>
+<h4 class="font-bold text-sm">Plan Includes:</h4>
+<ul class="mt-2 space-y-2 text-xs text-slate-500 dark:text-slate-400">
+<li class="flex items-center gap-2">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            Real-time check-in &amp; usage tracking
+                        </li>
+<li class="flex items-center gap-2">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            Advanced weight &amp; time spent graphs
+                        </li>
+<li class="flex items-center gap-2">
+<span class="w-1 h-1 bg-primary rounded-full"></span>
+                            Unlimited workout logs &amp; PR history
+                        </li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background-light dark:from-background-dark via-background-light/95 dark:via-background-dark/95 to-transparent z-40">
+<button class="w-full py-4 px-6 rounded-2xl bg-primary text-black font-display tracking-widest shadow-glow-lg hover:brightness-110 active:scale-[0.98] transition-all uppercase">
+            Continue to Payment
+        </button>
+<div class="mt-6 mb-1 mx-auto w-32 h-1 bg-slate-300 dark:bg-slate-800 rounded-full"></div>
+</div>
+</body></html>

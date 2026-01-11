@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login - Old Skool Gym</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&amp;family=Inter:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#FFFFFF",
+                        "background-light": "#F4F4F5",
+                        "background-dark": "#000000",
+                    },
+                    fontFamily: {
+                        display: ["Bungee", "cursive"],
+                        sans: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "4px",
+                    },
+                },
+            },
+        };
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --glow-color: rgba(255, 255, 255, 0.6);
+            --otp-glow: rgba(255, 255, 255, 0.4);
+        }
+        .glow-text {
+            text-shadow: 0 0 12px var(--glow-color);
+        }
+        .glow-button {
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+        }
+        .otp-input:focus {
+            box-shadow: 0 0 15px var(--otp-glow);
+            border-color: #FFFFFF !important;
+        }
+        body {
+            -webkit-tap-highlight-color: transparent;
+            min-height: 100dvh;
+            background-color: #000000;
+        }
+        input:focus {
+            outline: none;
+            border-color: #FFFFFF !important;
+            box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+        }
+    </style>
+<style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-white font-sans antialiased flex flex-col justify-center">
+<main class="px-8 w-full max-w-md mx-auto">
+<section class="flex flex-col items-center mb-16">
+<h1 class="font-display text-5xl tracking-tighter glow-text text-center uppercase leading-none">
+                Old<br/>Skool
+            </h1>
+</section>
+<form class="space-y-8" onsubmit="return false;">
+<div class="space-y-6">
+<div class="space-y-1.5">
+<label class="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-500 ml-1">Email</label>
+<input class="w-full bg-zinc-900 border border-zinc-700 text-white px-5 py-4 rounded-xl focus:ring-0 placeholder:text-zinc-600 transition-all" placeholder="yourname@email.com" type="email"/>
+</div>
+<div class="space-y-3">
+<label class="text-[10px] font-bold uppercase tracking-[0.2em] text-zinc-500 ml-1">OTP Code</label>
+<div class="flex justify-between gap-2">
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+<input class="otp-input w-full aspect-square bg-zinc-900 border border-zinc-800 text-white text-center text-xl font-display rounded-lg focus:ring-0 transition-all" inputmode="numeric" maxlength="1" type="text"/>
+</div>
+<div class="flex justify-end">
+<a class="text-[10px] font-bold uppercase tracking-widest text-zinc-400 hover:text-white transition-colors" href="#">
+                            Resend OTP
+                        </a>
+</div>
+</div>
+</div>
+<a href="dashboard.html" class="w-full bg-white text-black font-display text-xl py-5 rounded-2xl glow-button active:scale-[0.98] transition-transform uppercase mt-4 text-center">
+                Login
+            </a>
+</form>
+<div class="mt-12 flex flex-col items-center gap-6">
+<p class="text-[11px] font-medium text-zinc-500 uppercase tracking-wider">
+                Don't have an account?
+                <a class="text-white font-extrabold ml-1 hover:underline" href="signup.html">Sign Up</a>
+</p>
+</div>
+</main>
+<div class="fixed bottom-2 left-1/2 -translate-x-1/2 w-32 h-1 bg-zinc-800 rounded-full"></div>
+
+</body></html>
